@@ -31,9 +31,11 @@ export default function HeroPanel4() {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, ease: "easeOut" }}
-          className="viga-regular text-6xl sm:text-7xl md:text-8xl lg:text-9xl xl:text-[120px] font-light tracking-widest text-white"
+          className="libertinus-sans-regular text-5xl sm:text-7xl md:text-8xl lg:text-9xl xl:text-[120px] font-light tracking-widest text-white"
         >
-          CLIMATHER
+           <span className="inline-block align-center text-[1.2em] leading-none">
+            C
+          </span>LIMATHER
         </motion.h1>
 
         {/* Subtle Divider */}
@@ -49,7 +51,7 @@ export default function HeroPanel4() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.5 }}
-          className="text-white/60 text-sm sm:text-base font-light tracking-[0.3em] uppercase"
+          className="text-white/60 text-sm font-light tracking-[0.3em] uppercase"
         >
           Together We Live
         </motion.p>

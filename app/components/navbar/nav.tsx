@@ -74,14 +74,16 @@ export default function Navbar() {
           y: isVisible ? 0 : -120,
           transition: { duration: 0.3, ease: "easeInOut" },
         }}
-        className="fixed top-0 left-0 right-0 w-full bg-linear-to-br text-black gfs-neohellenic-regular z-50 py-3 lg:p-3  shadow"
+        className="fixed top-0 left-0 right-0 w-full bg-linear-to-br text-black libertinus-sans-regular z-50 py-3 lg:p-3 shadow"
       >
         <div className="mx-auto lg:w-[80%] flex items-center justify-between px-4 lg:px-0 pt-2">
           {/* Left group: Logo + Desktop links */}
           <div className="flex items-center gap-8 lg:gap-12">
             {/* Logo */}
             <Link href="/" className="tracking-wider shrink-0">
-              <span className="text-md px-2 viga-regular">CLIMATHER</span>™
+              <span className="text-md px-2 libertinus-sans-regular">  <span className="inline-block align-center text-[1.2em] leading-none">
+            C
+          </span>LIMATHER</span>™
             </Link>
 
             {/* Desktop Menu - starts right after the logo, left-aligned */}

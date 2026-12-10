@@ -3,6 +3,7 @@
 @import url("https://fonts.googleapis.com/css2?family=Goldman&display=swap");
 @import url('https://fonts.googleapis.com/css2?family=Viga&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=WindSong&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Libertinus+Sans&display=swap');
 
 @import "tailwindcss";
 
@@ -34,6 +35,13 @@
   font-weight: 400;
   font-style: normal;
 }
+
+.libertinus-sans-regular {
+  font-family: "Libertinus Sans", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
 
 @theme inline {
   --color-background: #ffffff;

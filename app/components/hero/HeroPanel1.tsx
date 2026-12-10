@@ -62,7 +62,9 @@ export default function HeroPanel1() {
               transition={{ duration: 0.9, delay: 0.15, ease: "easeOut" }}
               className="text-4xl font-light leading-[1.1] text-black sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl"
             >
-              <span className="block viga-regular ">CLIMATHER</span>
+              <span className="block libertinus-sans-regular  "> <span className="inline-block align-center text-[1.2em] leading-none">
+            C
+          </span>LIMATHER</span>
               <span className="mt-3 block text-base font-light uppercase tracking-[0.45em] text-black/60 sm:mt-4 sm:text-lg md:text-xl">
                 Sparkling Water
               </span>

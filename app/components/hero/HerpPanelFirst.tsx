@@ -19,11 +19,13 @@ export default function HeroPanel1() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.9, delay: 0.15, ease: "easeOut" }}
-          className=" viga-regular text-5xl sm:text-6xl md:text-7xl lg:text-8xl xl:text-9xl font-light tracking-tight text-white leading-tight text-center "
+          className="libertinus-sans-regular text-5xl font-light leading-none tracking-tight text-white text-center sm:text-6xl md:text-7xl lg:text-8xl xl:text-9xl"
         >
-          CLIMATHER DRINKS
+          <span className="inline-block align-center text-[1.2em] leading-none">
+            C
+          </span>
+          <span className="align-baseline">LIMATHER DRINKS</span>
         </motion.h1>
-    
         <motion.span
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}

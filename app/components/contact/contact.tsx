@@ -1,8 +1,10 @@
 export default function ContactPage() {
   return (
     <main className=" gothic flex min-h-screen flex-col items-center justify-center bg-white px-6">
-      <h1 className="mb-8 text-4xl  text-neutral-900 md:text-6xl viga-regular">
-        CLIMATHER  DRINKS
+      <h1 className="mb-8 text-4xl  text-neutral-900 md:text-6xl libertinus-sans-regular">
+         <span className="inline-block align-center text-[1.2em] leading-none">
+            C
+          </span>LIMATHER  DRINKS
       </h1>
 
       <p className="mb-12 max-w-md text-center text-neutral-600">

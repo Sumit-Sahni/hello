@@ -21,7 +21,7 @@ export default function HeroPanel5() {
   return (
     <div
       ref={containerRef}
-      className="w-screen h-screen relative overflow-hidden flex items-center justify-center bg-white viga-regular"
+      className="w-screen h-screen relative overflow-hidden flex items-center justify-center bg-white libertinus-sans-regular"
     >
       {/* Background - Scrolling text with white faded edges */}
       <div className="absolute inset-0 flex items-center justify-center overflow-hidden">
@@ -39,7 +39,7 @@ export default function HeroPanel5() {
           {Array.from({ length: 30 }).map((_, index) => (
             <span
               key={index}
-              className=" text-5xl sm:text-6xl md:text-7xl lg:text-8xl xl:text-9xl font-light tracking-[0.15em] text-black select-none"
+              className=" text-5xl sm:text-6xl md:text-7xl lg:text-8xl xl:text-9xl font-light  text-black select-none"
             >
             CLIMATHER DRINKS
             </span>
