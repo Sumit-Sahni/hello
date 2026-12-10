@@ -23,7 +23,7 @@ export default function HeroPanel2() {
       transition={{ duration: 0.6, delay: 0.2 }}
       className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-light tracking-tight text-white leading-[1.05]"
     >
-      <span className="gothic">Climather Drinks</span>
+      <span className="viga-regular">CLIMATHER DRINKS</span>
 
       <span className="mt-3 block text-transparent bg-clip-text bg-gradient-to-r from-emerald-200 via-teal-200 to-emerald-100 text-xl sm:text-2xl md:text-3xl lg:text-4xl xl:text-5xl tracking-[0.2em] uppercase">
         Sparkling Water

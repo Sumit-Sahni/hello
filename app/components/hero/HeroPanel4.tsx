@@ -31,9 +31,9 @@ export default function HeroPanel4() {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, ease: "easeOut" }}
-          className="gothic text-6xl sm:text-7xl md:text-8xl lg:text-9xl xl:text-[120px] font-light tracking-widest text-white"
+          className="viga-regular text-6xl sm:text-7xl md:text-8xl lg:text-9xl xl:text-[120px] font-light tracking-widest text-white"
         >
-          Climather
+          CLIMATHER
         </motion.h1>
 
         {/* Subtle Divider */}

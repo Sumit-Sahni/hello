@@ -9,6 +9,7 @@ import { motion, AnimatePresence } from "framer-motion";
 const navLinks = [
   { href: "/", label: "Home", icon: <Home size={20} /> },
   { href: "/about", label: "Who we are" },
+  { href: "/contact", label: "Partners with us" },
 ];
 
 export default function Navbar() {
@@ -80,7 +81,7 @@ export default function Navbar() {
           <div className="flex items-center gap-8 lg:gap-12">
             {/* Logo */}
             <Link href="/" className="tracking-wider shrink-0">
-              <span className="text-md px-2 gothic">Climather Drinks</span>™
+              <span className="text-md px-2 viga-regular">CLIMATHER</span>™
             </Link>
 
             {/* Desktop Menu - starts right after the logo, left-aligned */}

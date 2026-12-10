@@ -35,7 +35,7 @@ export default function HeroPanel1() {
             initial={{ opacity: 0, x: 30 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.6 }}
-            className="flex w-full flex-1 flex-col items-start justify-center gap-6 text-left sm:gap-7 md:gap-8"
+            className="flex w-full flex-1 flex-col items-center justify-center gap-6 px-6 text-center sm:gap-7 md:gap-8 lg:items-start lg:text-left"
           >
             {/* Badge */}
             <motion.span
@@ -52,7 +52,7 @@ export default function HeroPanel1() {
               initial={{ scaleX: 0 }}
               animate={{ scaleX: 1 }}
               transition={{ duration: 0.8, delay: 0.3, ease: "easeOut" }}
-              className="h-px w-20 origin-left bg-black/20 sm:w-28"
+              className="h-px w-20 origin-center bg-black/20 sm:w-28 lg:origin-left"
             />
 
             {/* Title */}
@@ -62,9 +62,7 @@ export default function HeroPanel1() {
               transition={{ duration: 0.9, delay: 0.15, ease: "easeOut" }}
               className="text-4xl font-light leading-[1.1] text-black sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl"
             >
-              <span className="block gothic">
-                <span className="text-green-800">C</span>limather
-              </span>
+              <span className="block viga-regular ">CLIMATHER</span>
               <span className="mt-3 block text-base font-light uppercase tracking-[0.45em] text-black/60 sm:mt-4 sm:text-lg md:text-xl">
                 Sparkling Water
               </span>
@@ -75,7 +73,7 @@ export default function HeroPanel1() {
               initial={{ scaleX: 0 }}
               animate={{ scaleX: 1 }}
               transition={{ duration: 0.8, delay: 0.5, ease: "easeOut" }}
-              className="h-px w-20 origin-left bg-black/20 sm:w-28"
+              className="h-px w-20 origin-center bg-black/20 sm:w-28 lg:origin-left"
             />
 
             {/* Description */}
@@ -85,13 +83,13 @@ export default function HeroPanel1() {
               transition={{ duration: 0.8, delay: 0.6 }}
               className="max-w-lg text-sm font-light leading-relaxed text-black/60 sm:text-base md:text-lg"
             >
-              A new name in sparkling water, made in Bengaluru. Clean water, fine
-              bubbles, nothing added. Built for the table, the bar and the long
-              evening.
+              A new name in sparkling water, made in Bengaluru. Clean water,
+              fine bubbles, nothing added. Built for the table, the bar and the
+              long evening.
             </motion.p>
 
             {/* Details */}
-            <div className="flex flex-col items-start gap-2">
+            <div className="flex flex-col items-center gap-2 lg:items-start">
               <p className="text-[10px] font-light uppercase tracking-[0.35em] text-black/50 sm:text-xs">
                 Crisp · Clean · Carbonated
               </p>
