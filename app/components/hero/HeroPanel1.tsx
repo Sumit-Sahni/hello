@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion";
 import Image from "next/image";
-import climather from "../../../assets/water/magnific_premium-slim-aluminium-beverage-can_dtRlZSbXSL-Photoroom.png";
+import climather from "../../../assets/water/final.png";
 
 export default function HeroPanel1() {
   return (
@@ -22,7 +22,7 @@ export default function HeroPanel1() {
                   <Image
                     src={climather}
                     alt="Climather Drinks"
-                    className="h-full w-full scale-150 object-contain drop-shadow-2xl xl:scale-[1.8]"
+                    className="h-full w-full scale-100 object-contain drop-shadow-2xl"
                     priority
                   />
                 </div>
@@ -60,11 +60,15 @@ export default function HeroPanel1() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.9, delay: 0.15, ease: "easeOut" }}
-              className="text-4xl font-light leading-[1.1] text-black sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl"
+              className="text-4xl font-light leading-[1.1] text-[#003566] sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl"
             >
-              <span className="block libertinus-sans-regular  "> <span className="inline-block align-center text-[1.2em] leading-none">
-            C
-          </span>LIMATHER</span>
+              <span className="block libertinus-sans-regular  ">
+                {" "}
+                <span className="inline-block align-center text-[1.2em] leading-none">
+                  C
+                </span>
+                LIMATHER
+              </span>
               <span className="mt-3 block text-base font-light uppercase tracking-[0.45em] text-black/60 sm:mt-4 sm:text-lg md:text-xl">
                 Sparkling Water
               </span>

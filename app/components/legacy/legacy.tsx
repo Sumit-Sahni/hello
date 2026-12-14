@@ -2,7 +2,7 @@
 
 import { motion, type Variants } from "framer-motion";
 import Image from "next/image";
-import climather from "../../../assets/water/magnific_premium-slim-aluminium-beverage-can_dtRlZSbXSL-Photoroom.png";
+import climather from "../../../assets/water/final.png";
 
 const fadeUp: Variants = {
   hidden: { opacity: 0, y: 28 },

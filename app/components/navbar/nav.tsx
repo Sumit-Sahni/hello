@@ -81,7 +81,7 @@ export default function Navbar() {
           <div className="flex items-center gap-8 lg:gap-12">
             {/* Logo */}
             <Link href="/" className="tracking-wider shrink-0">
-              <span className="text-md px-2 libertinus-sans-regular">  <span className="inline-block align-center text-[1.2em] leading-none">
+              <span className="text-[#003566] text-md px-2 libertinus-sans-regular">  <span className="inline-block align-center text-[1.2em] leading-none">
             C
           </span>LIMATHER</span>™
             </Link>

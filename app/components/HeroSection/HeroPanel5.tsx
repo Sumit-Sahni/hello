@@ -5,7 +5,7 @@ import { useScroll, useTransform, motion } from "framer-motion";
 import Image from "next/image";
 
 // Import your bottle image
-import bottleImg from "../../../assets/water/magnific_premium-slim-aluminium-beverage-can_dtRlZSbXSL-Photoroom.png"; // Update path
+import bottleImg from "../../../assets/water/final.png"; // Update path
 
 export default function HeroPanel5() {
   const containerRef = useRef(null);
@@ -41,7 +41,7 @@ export default function HeroPanel5() {
               key={index}
               className=" text-5xl sm:text-6xl md:text-7xl lg:text-8xl xl:text-9xl font-light  text-black select-none"
             >
-            CLIMATHER DRINKS
+              CLIMATHER DRINKS
             </span>
           ))}
         </motion.div>
@@ -61,7 +61,7 @@ export default function HeroPanel5() {
           <Image
             src={bottleImg}
             alt="Climather Bottle"
-            className="w-full h-full object-contain drop-shadow-2xl scale-[1.8]"
+            className="w-full h-full object-contain drop-shadow-2xl scale-100"
             priority
           />
         </div>
