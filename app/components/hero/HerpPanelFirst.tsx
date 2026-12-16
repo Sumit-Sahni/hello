@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 
 export default function HeroPanel1() {
   return (
-    <div className="min-h-screen w-full bg-white flex items-center justify-center px-6">
+    <div className="min-h-svh w-full bg-white flex flex-col items-center justify-start px-6 pt-[30vh] sm:justify-center sm:pt-0">
       <div className="flex flex-col items-center justify-center text-center gap-4 sm:gap-6">
         <motion.span
           initial={{ opacity: 0, y: 15 }}

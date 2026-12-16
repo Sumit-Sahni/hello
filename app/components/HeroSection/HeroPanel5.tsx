@@ -5,7 +5,7 @@ import { useScroll, useTransform, motion } from "framer-motion";
 import Image from "next/image";
 
 // Import your bottle image
-import bottleImg from "../../../assets/water/final.png"; // Update path
+import bottleImg from "../../../assets/water/final2.png"; // Update path
 
 export default function HeroPanel5() {
   const containerRef = useRef(null);

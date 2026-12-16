@@ -2,7 +2,8 @@
 
 import { motion } from "framer-motion";
 import Image from "next/image";
-import climather from "../../../assets/water/final.png";
+import climather from "../../../assets/water/final2.png";
+import { MoveRight } from "lucide-react";
 
 export default function HeroPanel1() {
   return (
@@ -16,20 +17,19 @@ export default function HeroPanel1() {
             transition={{ duration: 0.6, delay: 0.1 }}
             className="flex w-full flex-1 items-center justify-center"
           >
-            <div className="relative w-full max-w-xs overflow-hidden bg-accent-100 sm:max-w-sm md:max-w-md lg:max-w-lg xl:max-w-xl">
-              <div className="flex aspect-[3/4] w-full items-center justify-center p-4 sm:p-6">
+            <div className="relative w-full max-w-55 overflow-hidden bg-accent-100 sm:max-w-xs md:max-w-sm lg:max-w-md xl:max-w-lg">
+              <div className="flex aspect-3/4 max-h-[45vh] w-full items-center justify-center p-3 sm:max-h-[55vh] sm:p-5 md:max-h-none md:p-6">
                 <div className="relative flex h-full w-full items-center justify-center">
                   <Image
                     src={climather}
                     alt="Climather Drinks"
-                    className="h-full w-full scale-100 object-contain drop-shadow-2xl"
+                    className="h-full w-full object-contain object-center drop-shadow-2xl"
                     priority
                   />
                 </div>
               </div>
             </div>
           </motion.div>
-
           {/* Right Side - Content */}
           <motion.div
             initial={{ opacity: 0, x: 30 }}
@@ -44,7 +44,7 @@ export default function HeroPanel1() {
               transition={{ duration: 0.8, ease: "easeOut" }}
               className="text-[10px] font-light tracking-[0.45em] text-black/60 sm:text-xs"
             >
-              From the House of Climather
+              FROM THE HOUSE OF CLIMATHER
             </motion.span>
 
             {/* Divider */}
@@ -89,9 +89,9 @@ export default function HeroPanel1() {
               transition={{ duration: 0.8, delay: 0.6 }}
               className="max-w-lg text-sm font-light leading-relaxed text-black/60 sm:text-base md:text-lg"
             >
-              A new name in sparkling water, made in Bengaluru. Clean water,
-              fine bubbles, nothing added. Built for the table, the bar and the
-              long evening.
+              A new name in sparkling water, made in India. Clean water, fine
+              bubbles, nothing added. Built for the table, the bar and the long
+              evening.
             </motion.p>
 
             {/* Details */}
@@ -108,9 +108,9 @@ export default function HeroPanel1() {
             <motion.button
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
-              className="w-48 rounded-full bg-black px-8 py-3.5 text-[10px] font-light uppercase tracking-[0.25em] text-white shadow-lg transition-all hover:bg-black/80 hover:shadow-xl sm:w-52 sm:px-10 sm:py-4 sm:text-xs lg:w-56"
+              className="flex w-48 items-center justify-center rounded-full bg-black px-8 py-3.5 text-white shadow-lg transition-all hover:bg-black/80 hover:shadow-xl sm:w-52 sm:px-10 sm:py-4 lg:w-56"
             >
-              Scroll
+              <MoveRight className="h-4 w-6" />
             </motion.button>
           </motion.div>
         </div>

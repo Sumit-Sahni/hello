@@ -91,7 +91,7 @@ export default function WhoWeAre() {
         >
           Made for the moments
           <br />
-          <span className="italic">we live together.</span>
+          <span className="italic">we live <span className="text-[#003566]">together.</span> </span>
         </motion.h2>
 
         {/* Intro */}
@@ -281,7 +281,7 @@ export default function WhoWeAre() {
             <span className="h-px w-12 bg-black" />
             <div>
              
-              <p className="text-xs uppercase tracking-[0.3em] text-black/60">
+              <p className="text-xs uppercase tracking-[0.3em] text-[#003566]">
                 Climather
               </p>
                <p

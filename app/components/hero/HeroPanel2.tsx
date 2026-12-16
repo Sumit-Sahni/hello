@@ -4,7 +4,7 @@ import { motion } from 'framer-motion';
 
 export default function HeroPanel2() {
   return (
-    <div className="w-screen h-full bg-gradient-to-br from-emerald-900 via-emerald-800 to-teal-900 flex items-center justify-center px-4 py-20 sm:px-6 sm:py-24 md:px-8 md:py-28 lg:px-16 lg:py-32 xl:px-24 xl:py-36">
+    <div className="w-screen h-full bg-linear-to-br from-emerald-900 via-emerald-800 to-teal-900 flex items-center justify-center px-4 py-20 sm:px-6 sm:py-24 md:px-8 md:py-28 lg:px-16 lg:py-32 xl:px-24 xl:py-36">
   <div className="max-w-4xl w-full flex flex-col items-center text-center">
     {/* Badge */}
     <motion.span
