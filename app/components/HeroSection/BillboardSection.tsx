@@ -76,7 +76,7 @@ export default function BillboardSection() {
           className="text-center mt-6 sm:mt-8"
         >
           <p className="text-white/15 text-[8px] sm:text-[10px] tracking-[0.3em] uppercase font-light">
-            © 2027 Climather Drinks | Pure Water, Elevated
+            © 2027 Climather Drinks 
           </p>
         </motion.div>
       </motion.div>

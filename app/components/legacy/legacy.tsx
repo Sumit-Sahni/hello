@@ -2,7 +2,7 @@
 
 import { motion, type Variants } from "framer-motion";
 import Image from "next/image";
-import climather from "../../../assets/water/final.png";
+import climather from "../../../assets/water/final2.png";
 
 const fadeUp: Variants = {
   hidden: { opacity: 0, y: 28 },
@@ -215,49 +215,7 @@ export default function WhoWeAre() {
           ))}
         </div>
 
-        {/* Journey */}
-        <div className="mt-24 border-t border-black/15 pt-16">
-          <motion.h3
-            variants={fadeUp}
-            initial="hidden"
-            whileInView="show"
-            viewport={{ once: true }}
-            className="max-w-2xl font-serif text-3xl leading-tight md:text-4xl"
-            style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-          >
-            From a thought to your hands.
-          </motion.h3>
-
-          <div className="mt-12 space-y-10">
-            {journey.map((item, i) => (
-              <motion.div
-                key={item.year}
-                variants={fadeUp}
-                initial="hidden"
-                whileInView="show"
-                viewport={{ once: true }}
-                custom={6 + i}
-                className="grid grid-cols-[90px_1fr] gap-6 border-b border-black/15 pb-8 last:border-none"
-              >
-                <span
-                  className="font-serif text-2xl text-black"
-                  style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
-                >
-                  {item.year}
-                </span>
-
-                <div>
-                  <h4 className="mb-2 font-serif text-xl text-black">
-                    {item.title}
-                  </h4>
-                  <p className="max-w-xl text-[15px] leading-relaxed text-[#3a3a3a]">
-                    {item.text}
-                  </p>
-                </div>
-              </motion.div>
-            ))}
-          </div>
-        </div>
+       
 
         {/* Closing message */}
         <motion.div
@@ -299,7 +257,7 @@ export default function WhoWeAre() {
       <div className="relative mx-auto max-w-6xl px-6 pb-16 md:px-12">
         <div className="h-px w-full bg-black/25" />
         <p className="mt-4 text-center text-[10px] uppercase tracking-[0.4em] text-black/50">
-          Climather · A thought since 2024 · A drink for 2027
+          Climather 
         </p>
       </div>
     </section>

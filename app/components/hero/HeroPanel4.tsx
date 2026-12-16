@@ -4,7 +4,7 @@ import { motion } from 'framer-motion';
 import Image from 'next/image';
 
 // Import your background image
-import heroBg4 from "../../../assets/water/moment.png"; // Update path
+import heroBg4 from "../../../assets/water/moment2.png"; // Update path
 
 export default function HeroPanel4() {
   return (
@@ -43,7 +43,7 @@ export default function HeroPanel4() {
           initial={{ opacity: 0, width: 0 }}
           animate={{ opacity: 1, width: "80px" }}
           transition={{ duration: 0.6, delay: 0.3 }}
-          className="h-0.5 bg-gradient-to-r from-white/20 via-white/60 to-white/20 rounded-full my-4 sm:my-6"
+          className="h-0.5 bg-linear-to-r from-white/20 via-white/60 to-white/20 rounded-full my-4 sm:my-6"
         />
 
         {/* Subtitle */}

@@ -14,14 +14,14 @@ export default function Hero() {
     offset: ["start start", "end end"],
   });
 
-  // HeroPanelFirst: slides out 0% → 20%
-  const panelFirstX = useTransform(scrollYProgress, [0, 0.2], ["0%", "-100%"]);
+  // HeroPanelFirst: slides out 0% → 33%
+  const panelFirstX = useTransform(scrollYProgress, [0, 0.33], ["0%", "-100%"]);
 
-  // HeroPanel1: slides out 20% → 40%
-  const panel1X = useTransform(scrollYProgress, [0.2, 0.4], ["0%", "-100%"]);
+  // HeroPanel1: slides out 33% → 66%
+  const panel1X = useTransform(scrollYProgress, [0.33, 0.66], ["0%", "-100%"]);
 
   return (
-    <div ref={containerRef} className="relative h-[500vh]">
+    <div ref={containerRef} className="relative h-[300vh]">
       <div className="sticky top-0 h-screen overflow-hidden bg-gray-50">
         {/* Panel 4 - Bottom of stack (always visible) */}
         <div className="absolute inset-0">
