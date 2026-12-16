@@ -3,7 +3,7 @@
 import { motion } from "framer-motion";
 import Image from "next/image";
 import climather from "../../../assets/water/final2.png";
-import { MoveRight } from "lucide-react";
+
 
 export default function HeroPanel1() {
   return (
@@ -105,13 +105,7 @@ export default function HeroPanel1() {
             </div>
 
             {/* CTA Button */}
-            <motion.button
-              whileHover={{ scale: 1.05 }}
-              whileTap={{ scale: 0.95 }}
-              className="flex w-48 items-center justify-center rounded-full bg-black px-8 py-3.5 text-white shadow-lg transition-all hover:bg-black/80 hover:shadow-xl sm:w-52 sm:px-10 sm:py-4 lg:w-56"
-            >
-              <MoveRight className="h-4 w-6" />
-            </motion.button>
+            
           </motion.div>
         </div>
       </div>
