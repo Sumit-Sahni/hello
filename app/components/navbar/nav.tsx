@@ -74,7 +74,7 @@ export default function Navbar() {
           y: isVisible ? 0 : -120,
           transition: { duration: 0.3, ease: "easeInOut" },
         }}
-        className="fixed top-0 left-0 right-0 w-full bg-linear-to-br text-black libertinus-sans-regular z-50 py-3 lg:p-3 shadow"
+        className="fixed top-0 left-0 right-0 w-full bg-linear-to-br libertinus-sans-regular z-50 py-3 lg:p-3 "
       >
         <div className="mx-auto lg:w-[80%] flex items-center justify-between px-4 lg:px-0 pt-2">
           {/* Left group: Logo + Desktop links */}

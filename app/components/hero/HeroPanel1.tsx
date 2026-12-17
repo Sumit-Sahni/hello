@@ -1,12 +1,13 @@
 "use client";
 
-import { useRef } from "react";
+import { useRef, useState } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
 import Image from "next/image";
 import climather from "../../../assets/water/final2.png";
 
 export default function HeroPanel1() {
   const sectionRef = useRef(null);
+  const [hasHovered, setHasHovered] = useState(false);
 
   // Track scroll progress specifically for this section
   const { scrollYProgress } = useScroll({
@@ -15,7 +16,6 @@ export default function HeroPanel1() {
   });
 
   // Falling toward the right side transforms:
-  // x: moves right, y: drops down, rotate: tilts like it's falling, opacity: fades slightly
   const imageX = useTransform(scrollYProgress, [0, 1], ["0%", "65%"]);
   const imageY = useTransform(scrollYProgress, [0, 1], ["0%", "45%"]);
   const imageRotate = useTransform(scrollYProgress, [0, 1], [0, 28]);
@@ -26,7 +26,7 @@ export default function HeroPanel1() {
       <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 md:px-8 lg:px-12">
         <div className="flex min-h-screen flex-col-reverse items-center justify-center gap-8 pt-24 pb-12 lg:flex-row lg:gap-12 xl:gap-16 lg:pt-28 lg:pb-16">
           
-          {/* Left Side - Image with falling-to-right scroll effect */}
+          {/* Left Side - Image with falling-to-right scroll effect + slow grayscale-to-color */}
           <div className="flex w-full flex-1 items-center justify-center overflow-visible">
             <motion.div
               initial={{ opacity: 0, x: -30 }}
@@ -40,13 +40,18 @@ export default function HeroPanel1() {
               }}
               className="relative w-full max-w-55 origin-bottom-right will-change-transform sm:max-w-xs md:max-w-sm lg:max-w-md xl:max-w-lg"
             >
-              <div className="relative overflow-hidden bg-accent-100">
+              <div
+                onMouseEnter={() => setHasHovered(true)}
+                className="relative overflow-hidden bg-accent-100"
+              >
                 <div className="flex aspect-3/4 max-h-[45vh] w-full items-center justify-center p-3 sm:max-h-[55vh] sm:p-5 md:max-h-none md:p-6">
                   <div className="relative flex h-full w-full items-center justify-center">
                     <Image
                       src={climather}
                       alt="Climather Drinks"
-                      className="h-full w-full object-contain object-center drop-shadow-2xl"
+                      className={`h-full w-full object-contain object-center drop-shadow-2xl transition-[filter] duration-1800 ease-[cubic-bezier(0.16,1,0.3,1)] ${
+                        hasHovered ? "grayscale-0" : "grayscale"
+                      }`}
                       priority
                     />
                   </div>

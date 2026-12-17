@@ -9,37 +9,38 @@ import HeroPanelFirst from "./HerpPanelFirst";
 export default function Hero() {
   const containerRef = useRef(null);
 
-  const { scrollYProgress } = useScroll({
-    target: containerRef,
-    offset: ["start start", "end end"],
-  });
+const { scrollYProgress } = useScroll({
+  target: containerRef,
+  offset: ["start start", "end end"],
+});
 
-  // Smooth scroll progress for inertial glide
-  const smoothProgress = useSpring(scrollYProgress, {
-    stiffness: 90,
-    damping: 28,
-    mass: 0.6,
-    restDelta: 0.001,
-  });
+// Sweet spot: responsive enough to feel user-controlled,
+// but damped + moderate stiffness so it still glides smoothly
+const smoothProgress = useSpring(scrollYProgress, {
+  stiffness: 45,
+  damping: 40,
+  mass: 0.8,
+  restDelta: 0.001,
+});
 
-  // HeroPanelFirst: 0% → 28%
-  const panelFirstX = useTransform(smoothProgress, [0, 0.28], ["0%", "-100%"]);
-  const panelFirstOpacity = useTransform(
-    smoothProgress,
-    [0, 0.22, 0.28],
-    [1, 0.85, 0.6]
-  );
+// HeroPanelFirst: 0% → 34%
+const panelFirstX = useTransform(smoothProgress, [0, 0.34], ["0%", "-100%"]);
+const panelFirstOpacity = useTransform(
+  smoothProgress,
+  [0, 0.26, 0.34],
+  [1, 0.85, 0.6]
+);
 
-  // HeroPanel1: starts at 0.25 (PanelFirst is ~90% gone) → ends at 0.53
-  const panel1X = useTransform(smoothProgress, [0.28, 0.56], ["0%", "-100%"]);
+// HeroPanel1: starts at 0.34 → ends at 0.68
+const panel1X = useTransform(smoothProgress, [0.34, 0.68], ["0%", "-100%"]);
 const panel1Opacity = useTransform(
   smoothProgress,
-  [0.28, 0.5, 0.56],
+  [0.34, 0.58, 0.68],
   [1, 0.85, 0.7]
 );
 
-  // Panel4 parallax scale as panels peel away
-  const panel4Scale = useTransform(smoothProgress, [0, 0.53], [1, 1.04]);
+// Panel4 parallax scale as panels peel away
+const panel4Scale = useTransform(smoothProgress, [0, 0.68], [1, 1.04]);
 
   return (
     <div ref={containerRef} className="relative h-[200vh]">
