@@ -31,12 +31,12 @@ export default function Hero() {
   );
 
   // HeroPanel1: starts at 0.25 (PanelFirst is ~90% gone) → ends at 0.53
-  const panel1X = useTransform(smoothProgress, [0.25, 0.53], ["0%", "-100%"]);
-  const panel1Opacity = useTransform(
-    smoothProgress,
-    [0.25, 0.47, 0.53],
-    [1, 0.85, 0.7]
-  );
+  const panel1X = useTransform(smoothProgress, [0.28, 0.56], ["0%", "-100%"]);
+const panel1Opacity = useTransform(
+  smoothProgress,
+  [0.28, 0.5, 0.56],
+  [1, 0.85, 0.7]
+);
 
   // Panel4 parallax scale as panels peel away
   const panel4Scale = useTransform(smoothProgress, [0, 0.53], [1, 1.04]);
