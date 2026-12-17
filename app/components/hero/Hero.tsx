@@ -1,7 +1,7 @@
 "use client";
 
 import { useRef } from "react";
-import { useScroll, useTransform, motion } from "framer-motion";
+import { useScroll, useTransform, useSpring, motion } from "framer-motion";
 import HeroPanel1 from "./HeroPanel1";
 import HeroPanel4 from "./HeroPanel4";
 import HeroPanelFirst from "./HerpPanelFirst";
@@ -14,27 +14,54 @@ export default function Hero() {
     offset: ["start start", "end end"],
   });
 
-  // HeroPanelFirst: slides out 0% → 33%
-  const panelFirstX = useTransform(scrollYProgress, [0, 0.33], ["0%", "-100%"]);
+  // Smooth scroll progress for inertial glide
+  const smoothProgress = useSpring(scrollYProgress, {
+    stiffness: 90,
+    damping: 28,
+    mass: 0.6,
+    restDelta: 0.001,
+  });
 
-  // HeroPanel1: slides out 33% → 66%
-  const panel1X = useTransform(scrollYProgress, [0.33, 0.66], ["0%", "-100%"]);
+  // HeroPanelFirst: 0% → 28%
+  const panelFirstX = useTransform(smoothProgress, [0, 0.28], ["0%", "-100%"]);
+  const panelFirstOpacity = useTransform(
+    smoothProgress,
+    [0, 0.22, 0.28],
+    [1, 0.85, 0.6]
+  );
+
+  // HeroPanel1: starts at 0.25 (PanelFirst is ~90% gone) → ends at 0.53
+  const panel1X = useTransform(smoothProgress, [0.25, 0.53], ["0%", "-100%"]);
+  const panel1Opacity = useTransform(
+    smoothProgress,
+    [0.25, 0.47, 0.53],
+    [1, 0.85, 0.7]
+  );
+
+  // Panel4 parallax scale as panels peel away
+  const panel4Scale = useTransform(smoothProgress, [0, 0.53], [1, 1.04]);
 
   return (
-    <div ref={containerRef} className="relative h-[300vh]">
+    <div ref={containerRef} className="relative h-[200vh]">
       <div className="sticky top-0 h-screen overflow-hidden bg-gray-50">
-        {/* Panel 4 - Bottom of stack (always visible) */}
-        <div className="absolute inset-0">
+        {/* Panel 4 - Bottom of stack */}
+        <motion.div style={{ scale: panel4Scale }} className="absolute inset-0">
           <HeroPanel4 />
-        </div>
+        </motion.div>
 
         {/* Panel 1 */}
-        <motion.div style={{ x: panel1X }} className="absolute inset-0 z-30">
+        <motion.div
+          style={{ x: panel1X, opacity: panel1Opacity }}
+          className="absolute inset-0 z-30 will-change-transform"
+        >
           <HeroPanel1 />
         </motion.div>
 
-        {/* HeroPanelFirst - top of stack, slides out first */}
-        <motion.div style={{ x: panelFirstX }} className="absolute inset-0 z-40">
+        {/* HeroPanelFirst - top of stack */}
+        <motion.div
+          style={{ x: panelFirstX, opacity: panelFirstOpacity }}
+          className="absolute inset-0 z-40 will-change-transform"
+        >
           <HeroPanelFirst />
         </motion.div>
       </div>
