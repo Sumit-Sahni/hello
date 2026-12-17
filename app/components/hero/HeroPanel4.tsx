@@ -11,12 +11,12 @@ export default function HeroPanel4() {
     <div className="w-screen h-full relative overflow-hidden flex items-center justify-center">
       
       {/* Background Image with Opacity */}
-      <div className="absolute inset-0 w-full h-full">
+      <div className="absolute inset-0 w-full h-full ">
         <Image
           src={heroBg4}
           alt="Climather Background"
           fill
-          className="object-cover opacity-40" // Adjust opacity here (40%)
+          className="object-cover opacity-40 " // Adjust opacity here (40%)
           priority
         />
         {/* Dark overlay for better text readability */}
