@@ -114,14 +114,14 @@ export default function HeroPanel1() {
               className="max-w-lg text-sm font-light leading-relaxed text-black/60 sm:text-base md:text-lg"
             >
               A new name in sparkling water, made in India. Clean water, fine
-              bubbles, nothing added. Built for the table, the bar and the long
+              bubbles, nothing added. Built for the table we care, and the long
               evening.
             </motion.p>
 
             {/* Details */}
             <div className="flex flex-col items-center gap-2 lg:items-start">
               <p className="text-[10px] font-light uppercase tracking-[0.35em] text-black/50 sm:text-xs">
-                Crisp · Clean · Carbonated
+                Crisp · Clean · 
               </p>
               <p className="max-w-sm text-[9px] uppercase leading-relaxed tracking-[0.2em] text-black/40 sm:text-[10px]">
                 Zero sugar · Zero calories · Serve chilled
