@@ -63,6 +63,10 @@
   --color-foreground: #171717;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   background: #ffffff;
   color: var(--color-foreground);
