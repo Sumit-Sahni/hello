@@ -14,14 +14,7 @@ const fadeUp: Variants = {
 };
 
 const values = [
-  {
-    title: "Made for connection",
-    text: "Climather is made for the conversations, laughter, and quiet pauses that bring people closer.",
-  },
-  {
-    title: "Made with care",
-    text: "From the first idea to the final can, every detail is shaped with intention and respect for the people who enjoy it.",
-  },
+  
   {
     title: "Made to be shared",
     text: "A good drink becomes better when it is part of a moment. Climather is created to be opened, passed around, and remembered.",
@@ -86,7 +79,7 @@ export default function WhoWeAre() {
           whileInView="show"
           viewport={{ once: true }}
           custom={1}
-          className="max-w-4xl font-serif text-4xl leading-[1.05] tracking-tight md:text-6xl"
+          className="max-w-4xl text-4xl leading-[1.05] tracking-tight md:text-6xl"
           style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
         >
           Made for the moments
@@ -103,7 +96,7 @@ export default function WhoWeAre() {
           custom={2}
           className="mt-8 max-w-2xl text-[17px] leading-[1.8] text-[#2a2a2a] md:text-lg"
         >
-          Climather began in 2024 with a simple thought. What if a drink could
+          Climather began in 2025 with a simple thought. What if a drink could
           bring people closer to the moments that make life feel good?
         </motion.p>
 
@@ -130,9 +123,9 @@ export default function WhoWeAre() {
             whileInView="show"
             viewport={{ once: true }}
             custom={3}
-            className="relative mx-auto w-full max-w-[340px]"
+            className="relative mx-auto w-full max-w-85"
           >
-            <div className="relative rotate-[-2deg] bg-[#fbf9f4] p-5 shadow-[0_25px_50px_-25px_rgba(0,0,0,0.45)] ring-1 ring-black/15">
+            <div className="relative -rotate-2 bg-[#fbf9f4] p-5 shadow-[0_25px_50px_-25px_rgba(0,0,0,0.45)] ring-1 ring-black/15">
               <div className="relative overflow-hidden bg-white">
                 <Image
                   src={climather}
@@ -149,7 +142,7 @@ export default function WhoWeAre() {
 
             {/* Tape corners */}
             <div className="absolute -left-2 -top-2 h-8 w-8 rotate-[-20deg] bg-black/10" />
-            <div className="absolute -right-2 -bottom-2 h-8 w-8 rotate-[15deg] bg-black/10" />
+            <div className="absolute -right-2 -bottom-2 h-8 w-8 rotate-15 bg-black/10" />
           </motion.div>
 
           {/* Story */}
@@ -185,7 +178,7 @@ export default function WhoWeAre() {
             <div className="mt-8 flex items-center gap-4">
               <span className="h-px w-12 bg-black" />
               <p className="text-xs uppercase tracking-[0.3em] text-black/60">
-                Climather · Since 2024
+                Climather · Since 2025
               </p>
             </div>
           </motion.div>
@@ -231,7 +224,7 @@ export default function WhoWeAre() {
             style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
           >
             “Climather is made for the moments we share. The laughter, the
-            conversations, the quiet pauses, and the everyday life we live
+            conversations, and the everyday life we live
             together.”
           </p>
 
@@ -254,12 +247,7 @@ export default function WhoWeAre() {
       </div>
 
       {/* Footer line */}
-      <div className="relative mx-auto max-w-6xl px-6 pb-16 md:px-12">
-        <div className="h-px w-full bg-black/25" />
-        <p className="mt-4 text-center text-[10px] uppercase tracking-[0.4em] text-black/50">
-          Climather 
-        </p>
-      </div>
+      
     </section>
   );
 }

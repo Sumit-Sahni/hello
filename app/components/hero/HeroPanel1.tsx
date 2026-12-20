@@ -117,10 +117,9 @@ export default function HeroPanel1() {
               animate={{ opacity: 1 }}
               transition={{ duration: 0.8, delay: 0.6 }}
               className="max-w-lg text-sm font-light leading-relaxed text-black/60 sm:text-base md:text-lg"
+              
             >
-              A new name in sparkling water, made in India. Clean water, fine
-              bubbles, nothing added. Built for the table we care, and the long
-              evening.
+              Thoughtful by design. Considered in every detail. Created to belong naturally in the places where people come together.
             </motion.p>
 
             {/* Details */}

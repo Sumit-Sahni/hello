@@ -38,6 +38,12 @@ const Footer = () => {
           >
             Home
           </Link>
+          <Link
+            href="/contact"
+            className="text-[#6e6e73] hover:text-gray-900 transition-colors duration-200 hover:underline underline-offset-4"
+          >
+            Contact
+          </Link>
         </div>
 
         {/* Bottom: Legal - Perfectly Centered */}
