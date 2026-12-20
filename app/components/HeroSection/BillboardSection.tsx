@@ -20,7 +20,7 @@ export default function BillboardSection() {
           initial={{ opacity: 0, y: 15 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.8, delay: 0.45, ease: easeOutExpo }}
-          className="libertinus-sans-regular mt-4 text-xl sm:text-2xl md:text-3xl font-light leading-snug text-[#003566]"
+          className="libertinus-sans-regular mt-4 text-2xl sm:text-2xl md:text-3xl font-light leading-snug text-[#003566]"
         >
           MADE FOR THE MOMENTS
           <br />
@@ -38,9 +38,9 @@ export default function BillboardSection() {
           initial={{ opacity: 0 }}
           animate={isInView ? { opacity: 1 } : {}}
           transition={{ duration: 0.8, delay: 0.3 }}
-          className="text-xs sm:text-sm font-light text-black/60"
+          className="text-xs sm:text-sm font-light text-black/60 italic leading-2.5 text-shadow-2xs"
         >
-          A belief at the heart of Climather.
+          "A belief at the heart of Climather".
         </motion.p>
 
         {/* Body */}
