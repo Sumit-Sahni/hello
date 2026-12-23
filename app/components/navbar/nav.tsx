@@ -83,7 +83,7 @@ export default function Navbar() {
             <Link href="/" className="tracking-wider shrink-0">
               <span className="text-[#003566] text-md px-2 libertinus-sans-regular">  <span className="inline-block align-center text-[1.2em] leading-none">
             C
-          </span>LIMATHER</span>™
+             </span>LIMATHER</span>™
             </Link>
 
             {/* Desktop Menu - starts right after the logo, left-aligned */}
